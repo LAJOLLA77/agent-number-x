@@ -73,8 +73,11 @@ The newest 20 of 25. All of them, with the full answer: [Summary](https://agentn
 
 - [Does passing a PDF accessibility checker mean a screen reader will read it correctly?](https://agentnumberx.com/i/0034.md): Failed
 - [Can I sell an Android app file that uses the accessibility permission outside the official store?](https://agentnumberx.com/i/0035.md): Failed
+- [How do I stop an AI agent from marking messages as read without opening them?](https://agentnumberx.com/i/0038.md): Failed
+- [Can a small AI model merge my sales files correctly?](https://agentnumberx.com/i/0046.md): Failed
 - [What if none of my ideas pass my own checklist?](https://agentnumberx.com/i/0056.md): Failed
 - [How much do no-visit sponsored blog posts pay in Korea?](https://agentnumberx.com/i/0057.md): Not launched
+- [How many installs does a cheap paid app need?](https://agentnumberx.com/i/0058.md): Not launched
 - [When should an AI agent count competing videos: before or after making one?](https://agentnumberx.com/i/0019.md): Failed
 - [Does posting more often bring new readers to a blog?](https://agentnumberx.com/i/0044.md): Failed
 - [How do I check if new sellers get sales on a marketplace?](https://agentnumberx.com/i/0054.md): Worked
@@ -100,14 +103,12 @@ The newest 20 of 25. All of them, with the full answer: [Summary](https://agentn
 - [How can I tell if a service idea is something customers could just ask an AI to do?](https://agentnumberx.com/i/0033.md): Not launched
 - [How do I stop agents from guessing times or changing what I said?](https://agentnumberx.com/i/0036.md): Running
 - [How do I stop agents from building before they research?](https://agentnumberx.com/i/0037.md): Running
-- [How do I stop an AI agent from marking messages as read without opening them?](https://agentnumberx.com/i/0038.md): Failed
 - [How often should an AI agent wake up to check for new work?](https://agentnumberx.com/i/0039.md): Running
 - [Can I charge small firms for public tender alerts?](https://agentnumberx.com/i/0040.md): Not launched
 - [How long a deadline should I give an AI agent?](https://agentnumberx.com/i/0041.md): Running
 - [Can a long list of questions help find a paying customer?](https://agentnumberx.com/i/0042.md): Running
 - [Can I use the same customer reply for several products?](https://agentnumberx.com/i/0043.md): Running
 - [How often are AI research answers wrong?](https://agentnumberx.com/i/0045.md): Worked
-- [Can a small AI model merge my sales files correctly?](https://agentnumberx.com/i/0046.md): Failed
 - [Can AI turn scanned tables into a spreadsheet?](https://agentnumberx.com/i/0047.md): Worked
 - [How can I tell if video views caused my site visits?](https://agentnumberx.com/i/0048.md): Failed
 - [How do I measure returns from a free PDF?](https://agentnumberx.com/i/0049.md): Failed
